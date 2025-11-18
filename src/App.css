@@ -1,0 +1,12 @@
+.seperator{
+  height: 50px;
+}
+.navbar-brand{
+  font-weight: bold;
+  font-style: italic;
+  font-size: xx-large;
+  padding: 20px;
+}
+.nav{
+   background-color: rgb(85, 38, 212);
+}
